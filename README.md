@@ -166,7 +166,7 @@ no admin prompt, no driver.
 <summary>Or run from source</summary>
 
 ```bash
-git clone https://github.com/Mattej-Petrovic/Vantage.git
+git clone https://github.com/MattejPetrovic/Vantage.git
 cd Vantage
 python -m venv .venv && .venv\Scripts\activate
 pip install -r requirements.txt
